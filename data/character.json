@@ -2,9 +2,9 @@
     {
         "maincolor": "#EA99B8",
         "subcolor": "#E17495",
-        "image": "/Dokidoki-Website/images/character/akane/Akane_uniform_normal.png",
-        "bg": "/Dokidoki-Website/images/character/akane/bg.png",
-        "item": "/Dokidoki-Website/images/character/akane/item.png",
+        "image": "/Dokidoki-Website/images/character/akane/Akane_uniform_normal.webp",
+        "bg": "/Dokidoki-Website/images/character/akane/bg.webp",
+        "item": "/Dokidoki-Website/images/character/akane/item.webp",
         "name": "紅月 茜",
         "spellname": "Akatsiki Akane",
         "intro": {
@@ -25,17 +25,17 @@
         "panel": "1",
         "hashtags": ["助人心切", "樂觀開朗"],
         "clothe": [
-            {"img_url": "/Dokidoki-Website/images/character/akane/Akane_uniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/akane_uniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/akane/Akane_JHuniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/akane_JHuniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/akane/Akane_casual_normal.png", "btn_url": "/Dokidoki-Website/images/button/akane_casual.png"}
+            {"img_url": "/Dokidoki-Website/images/character/akane/Akane_uniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/akane_uniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/akane/Akane_JHuniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/akane_JHuniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/akane/Akane_casual_normal.webp", "btn_url": "/Dokidoki-Website/images/button/akane_casual.webp"}
         ]
     },
     {
         "maincolor": "#F2DB92",
         "subcolor": "#ECB867",
-        "image": "/Dokidoki-Website/images/character/kurumi/Kurumi_uniform_normal.png",
-        "bg": "/Dokidoki-Website/images/character/kurumi/bg.png",
-        "item": "/Dokidoki-Website/images/character/kurumi/item.png",
+        "image": "/Dokidoki-Website/images/character/kurumi/Kurumi_uniform_normal.webp",
+        "bg": "/Dokidoki-Website/images/character/kurumi/bg.webp",
+        "item": "/Dokidoki-Website/images/character/kurumi/item.webp",
         "name": "朝日奈 胡桃",
         "spellname": "Asahina Kurumi",
         "intro": {
@@ -56,17 +56,17 @@
         "panel": "2",
         "hashtags": ["天才少女", "完美主義"],
         "clothe": [
-            {"img_url": "/Dokidoki-Website/images/character/kurumi/Kurumi_uniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/kurumi_uniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/kurumi/Kurumi_JHuniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/kurumi_JHuniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/kurumi/Kurumi_casual_normal.png", "btn_url": "/Dokidoki-Website/images/button/kurumi_casual.png"}
+            {"img_url": "/Dokidoki-Website/images/character/kurumi/Kurumi_uniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kurumi_uniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/kurumi/Kurumi_JHuniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kurumi_JHuniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/kurumi/Kurumi_casual_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kurumi_casual.webp"}
         ]
     },
     {
         "maincolor": "#A281BC",
         "subcolor": "#8259A7",
-        "image": "/Dokidoki-Website/images/character/kaoru/Kaoru_uniform_normal.png",
-        "bg": "/Dokidoki-Website/images/character/kaoru/bg.png",
-        "item": "/Dokidoki-Website/images/character/kaoru/item.png",
+        "image": "/Dokidoki-Website/images/character/kaoru/Kaoru_uniform_normal.webp",
+        "bg": "/Dokidoki-Website/images/character/kaoru/bg.webp",
+        "item": "/Dokidoki-Website/images/character/kaoru/item.webp",
         "name": "天井 薰",
         "spellname": "Amai Kaoru",
         "intro": {
@@ -88,17 +88,17 @@
         "panel": "3",
         "hashtags": ["科學癡", "毒舌"],
         "clothe": [
-            {"img_url": "/Dokidoki-Website/images/character/kaoru/Kaoru_uniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/kaoru_uniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/kaoru/Kaoru_JHuniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/kaoru_JHuniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/kaoru/Kaoru_casual_normal.png", "btn_url": "/Dokidoki-Website/images/button/kaoru_casual.png"}
+            {"img_url": "/Dokidoki-Website/images/character/kaoru/Kaoru_uniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kaoru_uniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/kaoru/Kaoru_JHuniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kaoru_JHuniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/kaoru/Kaoru_casual_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kaoru_casual.webp"}
         ]
     },
     {
         "maincolor": "#80ADE1",
         "subcolor": "#638BC6",
-        "image": "/Dokidoki-Website/images/character/hari/Hari_uniform_normal.png",
-        "bg": "/Dokidoki-Website/images/character/hari/bg.png",
-        "item": "/Dokidoki-Website/images/character/hari/item.png",
+        "image": "/Dokidoki-Website/images/character/hari/Hari_uniform_normal.webp",
+        "bg": "/Dokidoki-Website/images/character/hari/bg.webp",
+        "item": "/Dokidoki-Website/images/character/hari/item.webp",
         "name": "杉野 榛",
         "spellname": "Sugino Hari",
         "intro": {
@@ -120,17 +120,17 @@
         "panel": "4",
         "hashtags": ["低存在感", "高壓工作"],
         "clothe": [
-            {"img_url": "/Dokidoki-Website/images/character/hari/Hari_uniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/hari_uniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/hari/Hari_JHuniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/hari_JHuniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/hari/Hari_casual_normal.png", "btn_url": "/Dokidoki-Website/images/button/hari_casual.png"}
+            {"img_url": "/Dokidoki-Website/images/character/hari/Hari_uniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/hari_uniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/hari/Hari_JHuniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/hari_JHuniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/hari/Hari_casual_normal.webp", "btn_url": "/Dokidoki-Website/images/button/hari_casual.webp"}
         ]
     },
     {
         "maincolor": "#8D3945",
         "subcolor": "#AA525D",
-        "image": "/Dokidoki-Website/images/character/kaede/Kaede_uniform_normal.png",
-        "bg": "/Dokidoki-Website/images/character/kaede/bg.png",
-        "item": "/Dokidoki-Website/images/character/kaede/item.png",
+        "image": "/Dokidoki-Website/images/character/kaede/Kaede_uniform_normal.webp",
+        "bg": "/Dokidoki-Website/images/character/kaede/bg.webp",
+        "item": "/Dokidoki-Website/images/character/kaede/item.webp",
         "name": "白雪 楓",
         "spellname": "Sirayuki Kaede",
         "intro": {
@@ -152,17 +152,17 @@
         "panel": "5",
         "hashtags": ["優雅危險", "無拘無束"],
         "clothe": [
-            {"img_url": "/Dokidoki-Website/images/character/kaede/Kaede_uniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/kaede_uniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/kaede/Kaede_JHuniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/kaede_JHuniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/kaede/Kaede_casual_normal.png", "btn_url": "/Dokidoki-Website/images/button/kaede_casual.png"}
+            {"img_url": "/Dokidoki-Website/images/character/kaede/Kaede_uniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kaede_uniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/kaede/Kaede_JHuniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kaede_JHuniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/kaede/Kaede_casual_normal.webp", "btn_url": "/Dokidoki-Website/images/button/kaede_casual.webp"}
         ]
     },
     {
         "maincolor": "#A7D090",
         "subcolor": "#83AE5D",
-        "image": "/Dokidoki-Website/images/character/beru/Beru_uniform_normal.png",
-        "bg": "/Dokidoki-Website/images/character/beru/bg.png",
-        "item": "/Dokidoki-Website/images/character/beru/item.png",
+        "image": "/Dokidoki-Website/images/character/beru/Beru_uniform_normal.webp",
+        "bg": "/Dokidoki-Website/images/character/beru/bg.webp",
+        "item": "/Dokidoki-Website/images/character/beru/item.webp",
         "name": "小鳥遊 邊瑠",
         "spellname": "Takanashi Beru",
         "intro": {
@@ -184,9 +184,9 @@
         "panel": "6",
         "hashtags": ["體保生", "心口不一"],
         "clothe": [
-            {"img_url": "/Dokidoki-Website/images/character/beru/Beru_uniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/beru_uniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/beru/Beru_JHuniform_normal.png", "btn_url": "/Dokidoki-Website/images/button/beru_JHuniform.png"},
-            {"img_url": "/Dokidoki-Website/images/character/beru/Beru_casual_normal.png", "btn_url": "/Dokidoki-Website/images/button/beru_casual.png"}
+            {"img_url": "/Dokidoki-Website/images/character/beru/Beru_uniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/beru_uniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/beru/Beru_JHuniform_normal.webp", "btn_url": "/Dokidoki-Website/images/button/beru_JHuniform.webp"},
+            {"img_url": "/Dokidoki-Website/images/character/beru/Beru_casual_normal.webp", "btn_url": "/Dokidoki-Website/images/button/beru_casual.webp"}
         ]
     }
 ]
